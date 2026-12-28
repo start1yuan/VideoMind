@@ -1,0 +1,5 @@
+{
+  "name": "videomind-extension",
+  "private": true,
+  "type": "module"
+}
